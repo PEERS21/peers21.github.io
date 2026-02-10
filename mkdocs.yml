@@ -28,6 +28,5 @@ theme:
 
 nav:
   - Главная: index.md
-  - Архитектура: infrastructure.md
   - Безопасность (HMAC/Secrets): security.md
   - Юридическая информация: terms.md
